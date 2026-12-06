@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
-import '../Widgets/notification.dart';
+import 'package:material_ui/material_ui.dart';
+import '../Widgets/custom_info.dart';
 
 class NotificationScreen extends StatelessWidget {
   const NotificationScreen({super.key});
@@ -7,7 +7,7 @@ class NotificationScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ListView(
-      children: const [
+      children: [
 
   NotificationWidget(
     name: 'Xander Ford',

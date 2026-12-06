@@ -1,6 +1,6 @@
 
 import 'package:flutter/material.dart';
-import '../Widgets/newsfeed_card.dart';
+import '../Widgets/post_card.dart';
 
 class NewsFeedScreen extends StatelessWidget {
   const NewsFeedScreen({super.key});
@@ -8,22 +8,20 @@ class NewsFeedScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ListView(
-      children: [
-
-        NewsFeedCard(
+      children: const [
+        PostCard(
           userName: 'Gabriel Cruz',
           postContent: 'Kamusta',
           numOfLikes: 1000,
           date: 'October 11',
         ),
 
-        NewsFeedCard(
+        PostCard(
           userName: 'Lebron Jahamas',
           postContent:
               'Kicking off the holiday season with ICpEP-NCR!',
           numOfLikes: 250,
           date: 'December 2',
-          imagePath: '',
         ),
       ],
     );

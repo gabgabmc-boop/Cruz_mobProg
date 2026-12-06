@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'custom_text.dart';
 
-class NewsFeedCard extends StatelessWidget {
+class PostCard extends StatelessWidget {
   final String userName;
   final String postContent;
   final int numOfLikes;
   final String date;
   final String? imagePath;
 
-  const NewsFeedCard({
+  const PostCard({
     super.key,
     required this.userName,
     required this.postContent,
@@ -45,16 +45,13 @@ class NewsFeedCard extends StatelessWidget {
       child: Padding(
         padding: const EdgeInsets.all(12),
         child: Column(
-          crossAxisAlignment:
-              CrossAxisAlignment.start,
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Row(
               children: [
                 const CircleAvatar(
                   radius: 20,
-                  backgroundImage: NetworkImage(
-                    'https://i.pravatar.cc/150?img=5',
-                  ),
+                  child: Icon(Icons.person),
                 ),
                 const SizedBox(width: 10),
                 Expanded(
@@ -65,8 +62,7 @@ class NewsFeedCard extends StatelessWidget {
                       Text(
                         userName,
                         style: const TextStyle(
-                          fontWeight:
-                              FontWeight.bold,
+                          fontWeight: FontWeight.bold,
                         ),
                       ),
                       Text(
@@ -92,7 +88,8 @@ class NewsFeedCard extends StatelessWidget {
 
             const SizedBox(height: 10),
 
-            if (imagePath != null)
+            if (imagePath != null &&
+                imagePath!.isNotEmpty)
               Image.asset(
                 imagePath!,
                 height: 200,
